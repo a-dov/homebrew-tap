@@ -1,6 +1,6 @@
 cask "yt-local-downloader" do
-  version "1.2026.320"
-  sha256 "b25f2866ae1372cb357e1715674744edd46c2a1d67445315131858ff13ef3ffa"
+  version "1.2026.351"
+  sha256 "f57e696dc7d55995ceb41dc239191bf380676bd65d89b28158546923f641a463"
 
   url "https://malkindev.com/downloads/YT-Local-Downloader-#{version}.dmg"
   name "YT Local Downloader"
